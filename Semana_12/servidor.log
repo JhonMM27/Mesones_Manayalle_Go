@@ -1,0 +1,11 @@
+🚀 Iniciando servidor en :8080...
+✓ Servidor listo. Endpoints:
+   GET  http://localhost:8080/
+   GET  http://localhost:8080/libros
+   GET  http://localhost:8080/libros/1
+   GET  http://localhost:8080/usuarios
+   GET  http://localhost:8080/estadisticas
+   POST http://localhost:8080/prestamos  body: {"libro_id":1,"usuario_id":1}
+   POST http://localhost:8080/devoluciones  body: {"libro_id":1}
+
+Ctrl+C para detener.
